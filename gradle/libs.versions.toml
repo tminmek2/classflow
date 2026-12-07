@@ -1,0 +1,22 @@
+[versions]
+agp = "8.9.2"
+kotlin = "2.1.0"
+compose = "1.7.7"
+activity = "1.9.3"
+core = "1.15.0"
+work = "2.10.0"
+palette = "1.0.0"
+
+<ibraries>
+android-gradle = { module = "com.android.tools;build:gradle", version.ref = "agp" }
+kotlin-gradle = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+
+core-ktx = { module = "androidx.core:core-ktx", version.ref = "core" }
+activity-compose = { module = "androix.activity:activity-compose", version.ref = "activity" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+compose-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "work" }
+palette-ktx = { module = "androidx.palette:palette-ktx", version.ref = "palette" }
