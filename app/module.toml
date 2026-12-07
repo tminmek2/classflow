@@ -1,1 +1,15 @@
-# ClassFlow
+version = 2
+
+[module]
+type = "android-app"
+name = "app"
+languageLevel = "JAVA_8"
+output = "build/classes"
+
+[android]
+namespace = "com.tminmek.classflow"
+compileSdk = 36
+minDk = 26
+targetSdk = 36
+versionCode = 5
+versionName = "0.5"
